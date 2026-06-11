@@ -1,0 +1,193 @@
+2026-05-31 19:03:19 DEBUG TestNG - suiteXmlPath: "C:\Users\Chandra\AppData\Local\Temp\testng-eclipse--1263489013\testng-customsuite.xml"
+2026-05-31 19:03:19 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-31 19:03:19 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-05-31 19:03:19 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-31 19:03:19 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-31 19:03:19 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-31 19:03:19 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-31 19:03:19 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-31 19:03:19 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-31 19:03:19 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 3 ms.
+2026-05-31 19:03:19 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 9 ms.
+2026-05-31 19:03:19 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-31 19:03:19 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-31 19:03:19 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-31 19:03:19 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-31 19:03:19 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-31 19:03:19 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-31 19:03:19 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-31 19:03:19 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-31 19:03:19 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-31 19:03:19 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-05-31 19:03:19 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-31 19:03:19 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-31 19:03:19 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-31 19:03:19 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-31 19:03:19 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-31 19:03:19 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-31 19:03:20 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-31 19:03:20 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-31 19:03:20 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-31 19:03:20 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-31 19:03:20 INFO  Utils - [TestNG] Running:
+  C:\Users\Chandra\AppData\Local\Temp\testng-eclipse--1263489013\testng-customsuite.xml
+
+2026-05-31 19:03:20 INFO  Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 3 ms.
+2026-05-31 19:03:22 INFO  Login - ** imastarting **
+2026-05-31 19:03:23 INFO  Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@6be25526: 115 ms
+2026-05-31 19:03:24 INFO  Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@70e02081: 3 ms
+2026-05-31 19:03:24 INFO  Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@e4d2696: 18 ms
+2026-05-31 19:03:24 INFO  Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@5dbf5634: 11 ms
+2026-05-31 19:03:24 INFO  Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@39109136: 14 ms
+2026-05-31 19:03:24 INFO  Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@27c04377: 0 ms
+2026-06-01 00:06:53 DEBUG TestNG - suiteXmlPath: "D:\java\eclipse\Opencart\testng.xml"
+2026-06-01 00:06:53 INFO  Utils - [TestNG] Running:
+  D:\java\eclipse\Opencart\testng.xml
+
+2026-06-01 00:07:03 INFO  Login - ** imastarting **
+2026-06-01 00:07:29 DEBUG TestNG - suiteXmlPath: "D:\java\eclipse\Opencart\testng.xml"
+2026-06-01 00:07:29 INFO  Utils - [TestNG] Running:
+  D:\java\eclipse\Opencart\testng.xml
+
+2026-06-01 00:07:31 INFO  Login - ** imastarting **
+2026-06-01 00:16:08 DEBUG TestNG - suiteXmlPath: "D:\java\eclipse\Opencart\Crouse_BRowser.xml"
+2026-06-01 00:16:08 INFO  Utils - [TestNG] Running:
+  D:\java\eclipse\Opencart\Crouse_BRowser.xml
+
+2026-06-01 00:16:12 INFO  Login - ** imastarting **
+2026-06-01 00:16:12 INFO  Login - ** imastarting **
+2026-06-01 00:17:51 DEBUG TestNG - suiteXmlPath: "D:\java\eclipse\Opencart\Crouse_BRowser.xml"
+2026-06-01 00:17:51 INFO  Utils - [TestNG] Running:
+  D:\java\eclipse\Opencart\Crouse_BRowser.xml
+
+2026-06-01 00:17:54 INFO  Login - ** imastarting **
+2026-06-01 00:17:54 INFO  Login - ** imastarting **
+2026-06-01 00:18:48 DEBUG TestNG - suiteXmlPath: "D:\java\eclipse\Opencart\Crouse_BRowser.xml"
+2026-06-01 00:18:48 INFO  Utils - [TestNG] Running:
+  D:\java\eclipse\Opencart\Crouse_BRowser.xml
+
+2026-06-01 00:18:53 INFO  Login - ** imastarting **
+2026-06-01 00:18:58 INFO  Login - ** imastarting **
+2026-06-01 22:15:55 DEBUG TestNG - suiteXmlPath: "D:\java\eclipse\Opencart\testng.xml"
+2026-06-01 22:15:56 INFO  Utils - [TestNG] Running:
+  D:\java\eclipse\Opencart\testng.xml
+
+2026-06-01 22:16:13 INFO  Login - ** imastarting **
+2026-06-01 22:44:24 DEBUG TestNG - suiteXmlPath: "D:\java\eclipse\Opencart\testng.xml"
+2026-06-01 22:44:24 INFO  Utils - [TestNG] Running:
+  D:\java\eclipse\Opencart\testng.xml
+
+2026-06-01 22:44:29 INFO  Login - ** imastarting **
+2026-06-04 00:08:49 DEBUG TestNG - suiteXmlPath: "D:\java\eclipse\Opencart\testng.xml"
+2026-06-04 00:08:50 INFO  Utils - [TestNG] Running:
+  D:\java\eclipse\Opencart\testng.xml
+
+2026-06-04 00:09:33 DEBUG TestNG - suiteXmlPath: "D:\java\eclipse\Opencart\testng.xml"
+2026-06-04 00:09:33 INFO  Utils - [TestNG] Running:
+  D:\java\eclipse\Opencart\testng.xml
+
+2026-06-04 00:11:59 DEBUG TestNG - suiteXmlPath: "D:\java\eclipse\Opencart\testng.xml"
+2026-06-04 00:12:00 INFO  Utils - [TestNG] Running:
+  D:\java\eclipse\Opencart\testng.xml
+
+2026-06-04 00:16:01 DEBUG TestNG - suiteXmlPath: "D:\java\eclipse\Opencart\testng.xml"
+2026-06-04 00:16:02 INFO  Utils - [TestNG] Running:
+  D:\java\eclipse\Opencart\testng.xml
+
+2026-06-04 07:43:50 DEBUG TestNG - suiteXmlPath: "D:\java\eclipse\Opencart\testng.xml"
+2026-06-04 07:43:50 INFO  Utils - [TestNG] Running:
+  D:\java\eclipse\Opencart\testng.xml
+
+2026-06-04 07:49:10 DEBUG TestNG - suiteXmlPath: "D:\java\eclipse\Opencart\testng.xml"
+2026-06-04 07:49:10 INFO  Utils - [TestNG] Running:
+  D:\java\eclipse\Opencart\testng.xml
+
+2026-06-04 08:00:25 DEBUG TestNG - suiteXmlPath: "D:\java\eclipse\Opencart\testng.xml"
+2026-06-04 08:00:26 INFO  Utils - [TestNG] Running:
+  D:\java\eclipse\Opencart\testng.xml
+
+2026-06-04 08:10:16 DEBUG TestNG - suiteXmlPath: "D:\java\eclipse\Opencart\testng.xml"
+2026-06-04 08:10:17 INFO  Utils - [TestNG] Running:
+  D:\java\eclipse\Opencart\testng.xml
+
+2026-06-04 08:10:25 INFO  TestCase_Account_regestion - Test started
+2026-06-04 08:10:29 INFO  TestCase_Account_regestion - Account created successfully
+2026-06-04 08:12:38 DEBUG TestNG - suiteXmlPath: "D:\java\eclipse\Opencart\testng.xml"
+2026-06-04 08:12:38 INFO  Utils - [TestNG] Running:
+  D:\java\eclipse\Opencart\testng.xml
+
+2026-06-04 08:12:45 INFO  Login - ** imastarting **
+2026-06-04 08:14:12 DEBUG TestNG - suiteXmlPath: "D:\java\eclipse\Opencart\testng.xml"
+2026-06-04 08:14:13 INFO  Utils - [TestNG] Running:
+  D:\java\eclipse\Opencart\testng.xml
+
+2026-06-04 08:14:15 INFO  Login - ** imastarting **
+2026-06-04 08:14:16 INFO  Login - ** Ended **
+2026-06-04 08:15:14 DEBUG TestNG - suiteXmlPath: "D:\java\eclipse\Opencart\testng.xml"
+2026-06-04 08:15:14 INFO  Utils - [TestNG] Running:
+  D:\java\eclipse\Opencart\testng.xml
+
+2026-06-04 08:15:16 INFO  Login - ** imastarting **
+2026-06-04 08:15:17 INFO  Login - ** Ended **
+2026-06-04 08:15:19 INFO  TestCase_Account_regestion - Test started
+2026-06-04 08:15:23 INFO  TestCase_Account_regestion - Account created successfully
+2026-06-07 12:19:26 DEBUG TestNG - suiteXmlPath: "D:\java\eclipse\Opencart\testng.xml"
+2026-06-07 12:19:27 INFO  Utils - [TestNG] Running:
+  D:\java\eclipse\Opencart\testng.xml
+
+2026-06-07 12:20:17 DEBUG TestNG - suiteXmlPath: "D:\java\eclipse\Opencart\testng.xml"
+2026-06-07 12:20:17 INFO  Utils - [TestNG] Running:
+  D:\java\eclipse\Opencart\testng.xml
+
+2026-06-07 12:25:24 DEBUG TestNG - suiteXmlPath: "D:\java\eclipse\Opencart\testng.xml"
+2026-06-07 12:25:25 INFO  Utils - [TestNG] Running:
+  D:\java\eclipse\Opencart\testng.xml
+
+2026-06-07 12:25:32 INFO  Login - ** imastarting **
+2026-06-07 12:25:34 INFO  Login - ** Ended **
+2026-06-07 12:25:35 INFO  TestCase_Account_regestion - Test started
+2026-06-07 12:25:38 INFO  TestCase_Account_regestion - Account created successfully
+2026-06-07 13:01:06 DEBUG TestNG - suiteXmlPath: "D:\java\eclipse\Opencart\testng.xml"
+2026-06-07 13:01:07 INFO  Utils - [TestNG] Running:
+  D:\java\eclipse\Opencart\testng.xml
+
+2026-06-07 13:01:11 INFO  Login - ** imastarting **
+2026-06-07 13:01:12 INFO  Login - ** Ended **
+2026-06-07 13:01:14 INFO  TestCase_Account_regestion - Test started
+2026-06-07 13:01:17 INFO  TestCase_Account_regestion - Account created successfully
+2026-06-07 16:10:55 DEBUG TestNG - suiteXmlPath: "D:\java\eclipse\Opencart\testng.xml"
+2026-06-07 16:10:56 INFO  Utils - [TestNG] Running:
+  D:\java\eclipse\Opencart\testng.xml
+
+2026-06-07 16:11:02 INFO  Login - ** imastarting **
+2026-06-07 16:11:04 INFO  Login - ** Ended **
+2026-06-07 16:11:06 INFO  TestCase_Account_regestion - Test started
+2026-06-07 16:11:10 INFO  TestCase_Account_regestion - Account created successfully
+2026-06-07 16:17:52 DEBUG TestNG - suiteXmlPath: "D:\java\eclipse\Opencart\testng.xml"
+2026-06-07 16:17:53 INFO  Utils - [TestNG] Running:
+  D:\java\eclipse\Opencart\testng.xml
+
+2026-06-07 16:17:57 INFO  Login - ** imastarting **
+2026-06-07 16:17:59 INFO  Login - ** Ended **
+2026-06-07 16:18:01 INFO  TestCase_Account_regestion - Test started
+2026-06-07 16:18:05 INFO  TestCase_Account_regestion - Account created successfully
+2026-06-07 16:32:22 DEBUG TestNG - suiteXmlPath: "D:\java\eclipse\Opencart\testng.xml"
+2026-06-07 16:32:23 INFO  Utils - [TestNG] Running:
+  D:\java\eclipse\Opencart\testng.xml
+
+2026-06-07 16:32:28 INFO  Login - ** imastarting **
+2026-06-07 16:32:29 INFO  Login - ** Ended **
+2026-06-07 16:32:32 INFO  TestCase_Account_regestion - Test started
+2026-06-07 16:32:36 INFO  TestCase_Account_regestion - Account created successfully
+2026-06-09 23:38:27 DEBUG TestNG - suiteXmlPath: "D:\java\eclipse\Opencart\Docker.xml"
+2026-06-09 23:38:27 INFO  Utils - [TestNG] Running:
+  D:\java\eclipse\Opencart\Docker.xml
+
+2026-06-10 00:19:11 DEBUG TestNG - suiteXmlPath: "D:\java\eclipse\Opencart\Docker.xml"
+2026-06-10 00:19:12 INFO  Utils - [TestNG] Running:
+  D:\java\eclipse\Opencart\Docker.xml
+
+2026-06-10 08:30:57 DEBUG TestNG - suiteXmlPath: "D:\java\eclipse\Opencart\Docker.xml"
+2026-06-10 08:30:58 INFO  Utils - [TestNG] Running:
+  D:\java\eclipse\Opencart\Docker.xml
+
